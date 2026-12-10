@@ -1,4 +1,4 @@
-```bash
+
 Oi! Eu me chamo Cibelly.
 
 Sobre mim:
@@ -15,7 +15,6 @@ Desenvolvimento Backend: Experiência com desenvolvimento de aplicações web ut
 
 Engenharia de Software: Interesse em projetar, desenvolver, aprimorar e manter sistemas confiáveis, combinando boas práticas de programação, resolução de problemas e inovação contínua.
 
-```
 <div data-importer="techs" align="center">
   <img src="https://skillicons.dev/icons?i=java" height="40" alt="java logo"  />
   <img width="12" />
