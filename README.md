@@ -3,7 +3,7 @@
 <h1 align="center">Oi! Eu sou a Cibelly. </h1>
 
 <h2> 
-  Sobre mim . . .</h2>
+  Sobre mim: </h2>
 
 <p>
   Sou estudante de <strong>Análise e Desenvolvimento de Sistemas</strong>,
@@ -28,7 +28,6 @@
   em linguagens tipadas, arquitetura de software e desenvolvimento Back-End.
 </p>
 
----
 
 <h2> 
   ⚒️ Conhecimentos Técnicos</h2>
@@ -62,7 +61,7 @@
   combinando boas práticas de programação, resolução de problemas e inovação contínua.</li>
 </p>
 
----
+
 
 <h2>
   🖥️ Tecnologias </h2>
