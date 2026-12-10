@@ -1,4 +1,3 @@
-```bash
 <br clear="both">
 
 <h2 data-importer="text" align="left">Oi! Eu me chamo Cibelly.</h2>
