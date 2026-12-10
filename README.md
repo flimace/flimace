@@ -2,7 +2,7 @@
 
 <h1 align="center">Oi! Eu sou a Cibelly 👋</h1>
 
-<h2>👩 Sobre mim</h2>
+<h2> Sobre mim</h2>
 
 <p>
   Sou estudante de <strong>Análise e Desenvolvimento de Sistemas</strong>,
@@ -29,23 +29,23 @@
 
 ---
 
-<h2>💼 Conhecimentos Técnicos</h2>
+<h2> Conhecimentos Técnicos</h2>
 
-<h3>🗄️ Banco de Dados</h3>
+<h3> Banco de Dados</h3>
 
 <p>
   Experiência com bancos de dados relacionais, modelagem de dados, consultas SQL
   e gerenciamento de informações, com foco em organização, integridade e eficiência.
 </p>
 
-<h3>🔄 Engenharia de Dados</h3>
+<h3> Engenharia de Dados</h3>
 
 <p>
   Conhecimentos em conceitos de engenharia de dados, processamento de informações,
   estruturas de bancos de dados e fundamentos para construção de fluxos de dados confiáveis.
 </p>
 
-<h3>⚙️ Desenvolvimento Back-End</h3>
+<h3> Desenvolvimento Back-End</h3>
 
 <p>
   Experiência com desenvolvimento de aplicações web utilizando
@@ -53,7 +53,7 @@
   e princípios de desenvolvimento de software.
 </p>
 
-<h3>🏗️ Engenharia de Software</h3>
+<h3> Engenharia de Software</h3>
 
 <p>
   Interesse em projetar, desenvolver, aprimorar e manter sistemas confiáveis,
@@ -62,7 +62,7 @@
 
 ---
 
-<h2>🧰 Tecnologias </h2>
+<h2> Tecnologias </h2>
 
 <div data-importer="techs" align="center">
   <img src="https://skillicons.dev/icons?i=java" height="40" alt="java logo"  />
@@ -77,7 +77,7 @@
 </div>
 
 ###
-<h2> ⚙️ Ferramentas </h2>
+<h2>  Ferramentas </h2>
 <div data-importer="techs" align="center">
   <img src="https://skillicons.dev/icons?i=vscode" height="40" alt="vscode logo"  />
   <img width="12" />
