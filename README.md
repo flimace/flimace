@@ -16,7 +16,7 @@
 
 ###
 
-<p data-importer="text" align="left">**Banco de Dados:** Experiência com bancos de dados relacionais, modelagem de dados, consultas SQL e gerenciamento de informações, com foco em organização, integridade e eficiência.<br><br>**Engenharia de Dados:** Conhecimentos em conceitos de engenharia de dados, processamento de informações, estruturas de bancos de dados e fundamentos para construção de fluxos de dados confiáveis.<br><br>**Desenvolvimento Backend:** Experiência com desenvolvimento de aplicações web utilizando C# e .NET, explorando arquitetura backend, lógica de aplicações e princípios de desenvolvimento de software.<br><br>**Engenharia de Software:** Interesse em projetar, desenvolver, aprimorar e manter sistemas confiáveis, combinando boas práticas de programação, resolução de problemas e inovação contínua.</p>
+<p data-importer="text" align="left">***Banco de Dados:*** Experiência com bancos de dados relacionais, modelagem de dados, consultas SQL e gerenciamento de informações, com foco em organização, integridade e eficiência.<br><br>**Engenharia de Dados:** Conhecimentos em conceitos de engenharia de dados, processamento de informações, estruturas de bancos de dados e fundamentos para construção de fluxos de dados confiáveis.<br><br>**Desenvolvimento Backend:** Experiência com desenvolvimento de aplicações web utilizando C# e .NET, explorando arquitetura backend, lógica de aplicações e princípios de desenvolvimento de software.<br><br>**Engenharia de Software:** Interesse em projetar, desenvolver, aprimorar e manter sistemas confiáveis, combinando boas práticas de programação, resolução de problemas e inovação contínua.</p>
 
 ###
 
