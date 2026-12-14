@@ -11,7 +11,7 @@
 </p>
 
 <p>
-  Atualmente, atuo como <strong>Estagiária de TI </strong>, onde tenho a
+  Atualmente, atuo como <strong>Estagiária de TI</strong> do DPJ, onde tenho a
   oportunidade de ampliar meus conhecimentos técnicos e vivenciar na prática
   o funcionamento, a sustentação e a evolução de ambientes e sistemas de tecnologia.
 </p>
